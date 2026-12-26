@@ -1,0 +1,10 @@
+cd ~/storage/downloads
+ls
+cd ~
+gh repo clone EVE2810371/ESeach
+cp -r ~/storage/downloads/ESeachProject/. ~/ESeach/
+cd ~/ESeach
+git add .
+git status
+git commit -m "Upload ESeach project"
+git push
